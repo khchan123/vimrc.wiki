@@ -1,4 +1,6 @@
-(The instructions run on MacOs for MacVim)
+# How to setup Kelvin's personal vimrc
+(Yes, vim is my favorite IDE for coding. The following instructions run on MacOs for MacVim)
+
 **Install the Awesome version of Ultimate vimrc**
 ```
 git clone --depth=1 https://github.com/amix/vimrc.git ~/.vim_runtime
